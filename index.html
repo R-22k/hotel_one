@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Étoile Luxury Hotel</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  
+  <body>
+    <!-- Navigation -->
+    <header id="header">
+      <nav class="navbar">
+        <div class="logo">Étoile Hotel</div>
+
+        <ul class="nav-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="./pages/rooms.html">Rooms</a></li>
+          <li><a href="./pages/booking.html">Booking</a></li>
+          <li><a href="./pages/dashboard.html">Dashboard</a></li>
+          <li><a href="./pages/admin.html">Admin</a></li>
+          <li><a href="./pages/contact.html">Contact</a></li>
+        </ul>
+
+        <button class="book-btn">Book Now</button>
+
+        <div class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-slider">
+        <div class="slide active">
+          <img
+            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+          />
+        </div>
+
+        <div class="slide">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+          />
+        </div>
+
+        <div class="slide">
+          <img
+            src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+          />
+        </div>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="hero-tag"> ★ Five-Star Luxury Experience </span>
+        <h1>Experience Timeless Luxury</h1>
+
+        <p>
+          Discover premium comfort, elegant suites and exceptional hospitality.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="./pages/booking.html">
+            <button class="primary-btn">Book Your Stay</button>
+          </a>
+
+          <a href="./pages/rooms.html">
+            <button class="secondary-btn">Explore Rooms</button>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+      <div class="section-header">
+        <h2>Reserve Your Luxury Stay</h2>
+
+        <p>Select your preferred dates and guests.</p>
+      </div>
+      <div class="search-container">
+        <div class="search-field">
+          <label>Check In</label>
+          <input type="date" />
+        </div>
+
+        <div class="search-field">
+          <label>Check Out</label>
+          <input type="date" />
+        </div>
+
+        <div class="search-field">
+          <label>Guests</label>
+
+          <select>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          Search Availability
+        </button>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+      <div class="stat-card">
+        <h2 class="counter" data-target="25">0</h2>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-card">
+        <h2 class="counter" data-target="150">0</h2>
+        <p>Luxury Rooms</p>
+      </div>
+      <div class="stat-card">
+        <h2 class="counter" data-target="50000">0</h2>
+        <p>Happy Guests</p>
+      </div>
+      <div class="stat-card">
+        <h2 class="counter" data-target="49">0</h2>
+        <p>Customer Rating ×10</p>
+      </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms">
+      <div class="section-header">
+        <h2>Featured Rooms</h2>
+        <p>Luxury accommodations crafted for comfort.</p>
+      </div>
+
+      <div class="room-grid">
+        <article class="room-card">
+          <div class="room-image">
+            <img
+              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+              alt="Deluxe Room"
+            />
+          </div>
+
+          <div class="room-content">
+            <div class="rating">★★★★★</div>
+
+            <h3>Deluxe Suite</h3>
+
+            <p>
+              Spacious suite with luxury furnishings, king-size bed and city
+              views.
+            </p>
+
+            <ul class="amenities">
+              <li>WiFi</li>
+              <li>King Bed</li>
+              <li>Smart TV</li>
+            </ul>
+
+            <div class="room-footer">
+              <span>$250/Night</span>
+              <a href="./pages/room-details.html">
+                <button>View Details</button>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img
+              src="https://images.unsplash.com/photo-1566665797739-1674de7a421a"
+              alt="Executive Room"
+            />
+          </div>
+
+          <div class="room-content">
+            <div class="rating">★★★★★</div>
+
+            <h3>Executive Room</h3>
+
+            <p>Premium accommodation for business and leisure travelers.</p>
+
+            <ul class="amenities">
+              <li>WiFi</li>
+              <li>Lounge Access</li>
+              <li>Workspace</li>
+            </ul>
+
+            <div class="room-footer">
+              <span>$380/Night</span>
+              <a href="./pages/room-details.html">
+                <button>View Details</button>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img
+              src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+              alt="Presidential Suite"
+            />
+          </div>
+
+          <div class="room-content">
+            <div class="rating">★★★★★</div>
+
+            <h3>Presidential Suite</h3>
+
+            <p>The ultimate luxury experience with private services.</p>
+
+            <ul class="amenities">
+              <li>Private Lounge</li>
+              <li>Butler Service</li>
+              <li>Jacuzzi</li>
+            </ul>
+
+            <div class="room-footer">
+              <span>$750/Night</span>
+              <a href="./pages/room-details.html">
+                <button>View Details</button>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experiences">
+      <div class="section-header">
+        <h2>Exclusive Experiences</h2>
+        <p>Designed for comfort and unforgettable memories.</p>
+      </div>
+
+      <div class="experience-grid">
+        <div class="experience-card">
+          <i class="fa-solid fa-spa"></i>
+          <h3>Spa & Wellness</h3>
+        </div>
+
+        <div class="experience-card">
+          <i class="fa-solid fa-utensils"></i>
+          <h3>Fine Dining</h3>
+        </div>
+
+        <div class="experience-card">
+          <i class="fa-solid fa-dumbbell"></i>
+          <h3>Fitness Center</h3>
+        </div>
+
+        <div class="experience-card">
+          <i class="fa-solid fa-water-ladder"></i>
+          <h3>Infinity Pool</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Room Comparison Table-->
+    <section class="comparison">
+      <div class="section-header">
+        <h2>Compare Rooms</h2>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <tr>
+            <th>Feature</th>
+            <th>Deluxe</th>
+            <th>Executive</th>
+            <th>Presidential</th>
+          </tr>
+
+          <tr>
+            <td>WiFi</td>
+            <td>✓</td>
+            <td>✓</td>
+            <td>✓</td>
+          </tr>
+
+          <tr>
+            <td>Pool Access</td>
+            <td>✓</td>
+            <td>✓</td>
+            <td>✓</td>
+          </tr>
+
+          <tr>
+            <td>Private Lounge</td>
+            <td>✗</td>
+            <td>✓</td>
+            <td>✓</td>
+          </tr>
+
+          <tr>
+            <td>Butler Service</td>
+            <td>✗</td>
+            <td>✗</td>
+            <td>✓</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- Testimonials-->
+    <section class="testimonials">
+      <div class="section-header">
+        <h2>Guest Reviews</h2>
+      </div>
+
+      <div class="testimonial-slider">
+        <div class="testimonial active">
+          <p>"One of the finest hotel experiences I've ever had."</p>
+
+          <h4>Sarah Johnson</h4>
+        </div>
+
+        <div class="testimonial">
+          <p>"Exceptional service and beautiful rooms."</p>
+
+          <h4>Michael Adams</h4>
+        </div>
+
+        <div class="testimonial">
+          <p>"Luxury, comfort and elegance in every detail."</p>
+
+          <h4>Jessica White</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive gallery-->
+    <section class="gallery">
+      <div class="section-header">
+        <h2>Gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img
+          src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+        />
+        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa" />
+      </div>
+    </section>
+
+    <!-- Recommendation Section -->
+
+    <section class="recommendation">
+      <div class="section-header">
+        <h2>Find Your Perfect Stay</h2>
+        <p>Tell us your travel style and we'll recommend a room.</p>
+      </div>
+
+      <div class="recommendation-box">
+        <select id="tripType">
+          <option value="">Select Trip Type</option>
+
+          <option value="Business">Business</option>
+
+          <option value="Family">Family</option>
+
+          <option value="Honeymoon">Honeymoon</option>
+
+          <option value="Vacation">Vacation</option>
+        </select>
+
+        <div id="recommendationResult">Select a trip type above.</div>
+      </div>
+    </section>
+
+    <!-- Accessibility Panel -->
+
+    <div class="accessibility-panel">
+      <button id="increaseFont">A+</button>
+
+      <button id="decreaseFont">A-</button>
+
+      <button id="darkMode">🌙</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <h3>Étoile Hotel</h3>
+
+          <p>Experience luxury, comfort and exceptional hospitality.</p>
+
+          <div class="social-icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-x-twitter"></i>
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Rooms</a></li>
+            <li><a href="#">Booking</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact Us</h3>
+
+          <p>📍 Lagos, Nigeria</p>
+          <p>📞 +234 800 000 0000</p>
+          <p>✉ info@etoilehotel.com</p>
+        </div>
+
+        <div>
+          <h3>Send a Message</h3>
+
+          <form class="footer-form">
+            <input type="text" placeholder="Your Name" />
+
+            <input type="email" placeholder="Your Email" />
+
+            <textarea rows="4" placeholder="Message"></textarea>
+
+            <button>Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2026 Étoile Hotel. All Rights Reserved.</div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/accessibility.js"></script>
+
+    <button id="scrollTop">↑</button>
+  </body>
+</html>
